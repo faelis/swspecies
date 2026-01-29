@@ -30,7 +30,7 @@ const (
 ⠀⠀⠀⠈⠉⠉⠉⠉⠀⠀⠀⠉⠉⠉⠉⠁⠀⠈⠉⠉⠉⠉⠀⠀⠀⠀⠀⠉⠉⠉⠉⠉⠀⠉⠉⠉⠉⠉⠀⠀⠀⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠁⠀⠀⠀⠀⠀`
 )
 
-// List of Star Wars species with their language and homeworld sourced from https://starwars.fandom.com/wiki/Species
+// List of Star Wars species with their language and homeworld scraped from https://swapi.dev/api/species/
 var species = []string{
 	"Human species speaks Galactic Basic language and live on Coruscant",
 	"Droid have no language and no homeworld",
